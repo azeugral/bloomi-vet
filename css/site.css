@@ -52,13 +52,13 @@ section{position:relative;padding:var(--py) var(--px)}
 @keyframes abre{from{transform:scale(.1) rotate(-70deg)}to{transform:none}}
 @keyframes gira{to{transform:rotate(9deg)}}
 .pet{position:absolute;transform-origin:50% 100%}
-.samo{width:42%;left:26.6%;bottom:17%;animation:sobe 1s .3s var(--e) both,olha 7s 2.4s ease-in-out infinite}
-.gato{width:30%;left:4%;bottom:33.3%;animation:sobe 1s .55s var(--e) both,olha 8s 3.6s ease-in-out infinite}
-.gold{width:35.6%;left:59.6%;bottom:19%;animation:sobe 1s .55s var(--e) both,olha2 9s 3s ease-in-out infinite}
+.samo{width:42%;left:24.4%;bottom:17%;animation:sobe 1s .3s var(--e) both,olha 7s 2.4s ease-in-out infinite}
+.gato{width:30%;left:2.6%;bottom:33.3%;animation:sobe 1s .55s var(--e) both,olha 8s 3.6s ease-in-out infinite}
+.gold{z-index:1;width:36.4%;left:58.8%;bottom:19%;animation:sobe 1s .55s var(--e) both,olha2 9s 3s ease-in-out infinite}
 @keyframes sobe{from{transform:translateY(62%) rotate(3deg);opacity:0}30%{opacity:1}to{transform:none}}
 @keyframes olha{0%,58%,100%{transform:none}66%,84%{transform:translateY(-1.6%) rotate(-2.4deg)}}
 @keyframes olha2{0%,55%,100%{transform:none}64%,82%{transform:translateY(-1.4%) rotate(1.6deg)}}
-.ades{position:absolute;left:0;bottom:0;width:100%;overflow:visible;filter:drop-shadow(0 6px 10px rgba(6,48,95,.16))}
+.ades{z-index:2;position:absolute;left:0;bottom:0;width:100%;overflow:visible;filter:drop-shadow(0 6px 10px rgba(6,48,95,.16))}
 .papel{fill:var(--papel)}.tinta{fill:var(--mar)}
 .sub{width:min(43%,320px);margin-top:clamp(8px,1.4svh,16px)}
 .hero>*:not(.cai){position:relative}
@@ -172,8 +172,7 @@ form .bt{justify-self:center;min-height:58px;padding:0 40px}
 .end dt{font-weight:500}.end dd{margin:0}.end dd a{font-weight:600;text-decoration:none;text-underline-offset:4px}
 @media(hover:hover){.end dd a:hover{text-decoration:underline}}
 
-.rodape{position:relative;margin-top:clamp(120px,15vw,210px);background:var(--mar);color:var(--papel);text-align:center;padding:clamp(64px,8vw,110px) var(--px) 40px}
-.caramelo{position:absolute;left:50%;bottom:calc(100% - clamp(28px,4vw,56px));width:clamp(230px,30vw,420px);transform:translateX(-50%)}
+.rodape{position:relative;background:var(--mar);color:var(--papel);text-align:center;padding:clamp(64px,8vw,110px) var(--px) 40px}
 .r-logo{width:clamp(200px,24vw,320px);margin:0 auto}.r-sub{width:clamp(100px,12vw,160px);margin:14px auto 22px}
 .rodape em{display:inline-block}
 .rodape p{font-family:Lora,serif;font-size:20px}.rodape em{color:var(--rosa2)}

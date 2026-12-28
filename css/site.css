@@ -175,6 +175,7 @@ form .bt{justify-self:center;min-height:58px;padding:0 40px}
 .rodape{position:relative;margin-top:clamp(120px,15vw,210px);background:var(--mar);color:var(--papel);text-align:center;padding:clamp(64px,8vw,110px) var(--px) 40px}
 .caramelo{position:absolute;left:50%;bottom:calc(100% - clamp(28px,4vw,56px));width:clamp(230px,30vw,420px);transform:translateX(-50%)}
 .r-logo{width:clamp(200px,24vw,320px);margin:0 auto}.r-sub{width:clamp(100px,12vw,160px);margin:14px auto 22px}
+.rodape em{display:inline-block}
 .rodape p{font-family:Lora,serif;font-size:20px}.rodape em{color:var(--rosa2)}
 .rodape .cred{font:400 16px Instrument,sans-serif;margin-top:36px;opacity:.85}
 .zap{position:fixed;right:16px;bottom:16px;z-index:40;width:56px;height:56px;border-radius:6px;background:var(--mar);color:var(--papel);display:grid;place-items:center;opacity:0;transform:translateY(16px);pointer-events:none;box-shadow:0 0 0 2px var(--papel);transition:opacity .3s var(--e),transform .3s var(--e)}

@@ -2,7 +2,7 @@
 Site estático. Prévia com `noindex`.
 
 ## CONFIRMAR com a Dra. Mariana
-- Data de abertura e horários (não aparecem no site)
+- Horários de atendimento (não aparecem no site)
 - Lista de serviços e espécies atendidas
 - CRMV e foto dela
 - Uso das fotos dos posts no site
